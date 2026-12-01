@@ -7,47 +7,61 @@
   </head>
   <body>
     <header>
-      <a href="index.html">Kafé Hörnet</a>
-
-      <nav>
+      <a class="kafesidhuvud" href="index.html">Kafé Hörnet</a>
+      <nav class="menyn">
         <a href="index.html"> Start</a>
         <a href="menu.html"> · Meny ·</a>
         <a href="booking.html"> Boka bord</a>
       </nav>
     </header>
+    <section class="farmorhuvud">
+      <div class="sidtext">
+        <h1>Fika som på farmors tid</h1>
+        <p>
+          Nybakat varje morgon, kaffe från ett litet rosteri i Järna och ett
+          hörn som alltid är ledigt för dig. Välkommen in.
+        </p>
 
-    <h1>Fika som på farmors tid</h1>
-    <p>
-      Nybakat varje morgon, kaffe från ett litet rosteri i Järna och ett hörn
-      som alltid är ledigt för dig. Välkommen in.
-    </p>
-    <nav>
-      <a href="booking.html"> <button>Boka bord</button></a>
-    </nav>
-    <img src="images/hus.jpg" alt="cafe med stolar fotad utifrån" />
+        <nav>
+          <a class="knapp" href="booking.html"> Boka bord</a>
+        </nav>
+      </div>
+      <div class="tvastolarbilden">
+        <img
+          class="tvastolar"
+          src="images/tvastolar.jpg"
+          alt="cafe med stolar fotad utifrån"
+        />
+      </div>
+    </section>
 
     <h2>Veckans favoriter</h2>
-    <ol>
-      <li>
-        <img src="images/kanel.jpg" alt="kanelbulle" />
-        <p>Kanelbulle</p>
-        <p>Kardemumma i degen, pärlsocker på toppen. Bakad kl 06.30.</p>
-        <p>38 kr</p>
-      </li>
-      <li>
-        <img src="images/latte.jpg" alt="latte" />
+    <div class="trekortstart">
+      <ul>
+        <li class="kort1">
+          <img class="kanelbulle" src="images/kanel.jpg" alt="kanelbulle" />
+          <h3>Kanelbulle</h3>
+          <p>Kardemumma i degen, pärlsocker på toppen. Bakad kl 06.30.</p>
+          <p>38 kr</p>
+        </li>
+        <li class="kort2">
+          <img class="latte" src="images/latte.jpg" alt="latte" />
 
-        <p>Latte</p>
-        <p>Dubbel espresso och skummad mjölk. Havremjölk utan extra kostnad.</p>
-        <p>49 kr</p>
-      </li>
-      <img src="images/soppa.jpg" alt="soppa" />
-      <li>
-        <p>Dagens soppa</p>
-        <p>Just nu: rostad tomatsoppa med surdegsbröd och örtolja.</p>
-        <p>115 kr</p>
-      </li>
-    </ol>
+          <h3>Latte</h3>
+          <p>
+            Dubbel espresso och skummad mjölk. Havremjölk utan extra kostnad.
+          </p>
+          <p>49 kr</p>
+        </li>
+        <li class="kort3">
+          <img class="soppa" src="images/soppa.jpg" alt="soppa" />
+
+          <h3>Dagens soppa</h3>
+          <p>Just nu: rostad tomatsoppa med surdegsbröd och örtolja.</p>
+          <p>115 kr</p>
+        </li>
+      </ul>
+    </div>
     <h2>Öppet just nu</h2>
     <p>
       Vi har öppet måndag–fredag 07.30–18.00 och helger 09.00–17.00. Du hittar
