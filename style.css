@@ -147,19 +147,41 @@ header {
 
 .vegansk {
   border-radius: 30px;
-  padding: 2px 9px;
+  padding: 3px;
   background-color: darkgreen;
   width: fit-content;
   font-family: system-ui, Helvetica, Arial, sans-serif;
+  font-size: x-small;
   color: #ffffff;
+  display: inline-block;
 }
 
 .menyraden1 {
   max-width: 1100px;
   margin: 24px auto;
-  padding: 0px 24px;
   background-color: #fbf7f2;
-  flex-direction: row;
+  flex-direction: column;
   display: flex;
   font-family: Helvetica, Arial, sans-serif;
+}
+
+li {
+  display: block;
+}
+
+ul {
+  padding-left: 0;
+}
+
+.pris {
+  color: #b5502b;
+  margin-left: auto;
+}
+
+.kategori {
+  border-bottom: solid 1px;
+  border-radius: #2b211863;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
 }
