@@ -5,13 +5,13 @@
 }
 
 body {
-  background-color: #fbf7f2;
-}
-
-body {
   font-family: system-ui, Helvetica, Arial, sans-serif;
   line-height: 1.6;
   color: #2b2118;
+  background-color: #fbf7f2;
+  flex-direction: column;
+  display: flex;
+  margin: 0;
 }
 
 main {
@@ -180,8 +180,75 @@ ul {
 
 .kategori {
   border-bottom: solid 1px;
-  border-radius: #2b211863;
+  border-color: #2b211863;
   display: flex;
   flex-direction: row;
   justify-content: space-between;
+}
+
+footer .footer-parent {
+  padding: 35px;
+  background-color: #f1e8dc;
+  margin-top: auto;
+}
+
+.footer-hornet {
+  color: #b5502b;
+  font-size: small;
+}
+
+.inneholl {
+  max-width: 1100px;
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  margin: 0 auto;
+  margin-top: auto;
+}
+
+.open-right-now {
+  padding: 20px;
+  background-color: #f1e8dc;
+  border-radius: 30px;
+}
+
+.bokning {
+  max-width: 1100px;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+.fylla-i {
+  width: 100%;
+  font-family: Georgia, serif;
+}
+
+.bokningsfalt {
+  width: 100%;
+
+  padding: 15px;
+}
+
+.knappis {
+  padding: 10px;
+  background-color: #b5502b;
+  border-color: #b5502b;
+  border-radius: 30px;
+  font-size: larger;
+  color: #ffffff;
+}
+
+@media (max-width: 699px) {
+}
+
+.felmeddelande {
+  color: #c0392b;
+  font-family:
+    system-ui / Helvetica / Arial,
+    18px;
+}
+
+.hidden {
+  display: none;
 }

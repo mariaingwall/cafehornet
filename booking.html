@@ -21,24 +21,30 @@
         Fyll i formuläret så bekräftar vi via e-post inom en timme under
         öppettid. Sällskap över 8 personer: ring oss.
       </p>
-      <section>
-        <form>
-          <p>
+      <section class="bokning">
+        <form id="signup-form" novalidate>
+          <p class="fylla-i">
             <label for="name">Namn</label>
-            <input type="text" id="name" required="" />
+            <input class="bokningsfalt" type="text" id="name" required="" />
+          </p>
+          <p class="felmeddelande hidden" id="namnfel">Fyll i namn</p>
+
+          <p class="fylla-i">
+            <label for="emails">E-post</label>
+            <input class="bokningsfalt" type="email" id="emails" required="" />
+          </p>
+          <p class="felmeddelande hidden" id="mailfel">
+            Fyll i en korrekt email-adress.
           </p>
 
-          <p>
-            <label for="emails">E-post</label>
-            <input type="email" id="emails" required="" />
-          </p>
-          <p>
+          <p class="fylla-i">
             <label for="dates">Datum</label>
-            <input type="date" id="dates" required="" />
+            <input class="bokningsfalt" type="date" id="dates" required="" />
           </p>
-          <p>
+          <p class="felmeddelande hidden" id="datumfel">Välj ett datum</p>
+          <p class="fylla-i">
             <label for="times">Tid</label>
-            <select id="times" required="">
+            <select class="bokningsfalt" id="times" required="">
               <option value="09.00">09.00</option>
               <option value="10.00">10.00</option>
               <option value="11.00">11.00</option>
@@ -49,9 +55,10 @@
               <option value="16.00">16.00</option>
             </select>
           </p>
-          <p>
+          <p class="felmeddelande hidden" id="tidfel">Välj en tid</p>
+          <p class="fylla-i">
             <label for="peepz">Antal personer</label>
-            <select id="peepz" required="">
+            <select class="bokningsfalt" id="peepz" required="">
               <option value="1">1</option>
               <option value="2">2</option>
               <option value="3">3</option>
@@ -62,28 +69,38 @@
               <option value="8">8</option>
             </select>
           </p>
-
-          <p />
+          <p class="felmeddelande hidden" id="antalfel">Välj antal personer</p>
           <p>
             <label for="skriv">Vill du meddela oss något?</label>
-            <input type="text" id="skriv" />
+            <input class="bokningsfalt" type="text" id="skriv" />
           </p>
-          <button>Skicka bokning</button>
+          <button class="knappis">Skicka bokning</button>
         </form>
       </section>
     </main>
     <footer>
-      <h3>Hitta hit:</h3>
-      <p>
-        Hörngatan 12, 118 65 Stockholm. Två minuter från Mariatorgets tunnelbana
-      </p>
+      <section class="footer-parent">
+        <div class="inneholl">
+          <div class="oppet">
+            <h3>Hitta hit:</h3>
+            <p>
+              Hörngatan 12, 118 65 Stockholm. Två minuter från Mariatorgets
+              tunnelbana
+            </p>
+            <p class="footer-hornet">© Kafé Hörnet 2026</p>
+          </div>
 
-      <h3>Öppettider:</h3>
-      <p>Måndag–fredag 07.30–18.00. Lördag–söndag 09.00–17.00.</p>
-      <h3>Kontakt:</h3>
-      <p>hej@kafehornet.example · 08-123 456 78</p>
-
-      <p>© Kafé Hörnet 2026</p>
+          <div class="oppet">
+            <h3>Öppettider:</h3>
+            <p>Måndag–fredag 07.30–18.00. Lördag–söndag 09.00–17.00.</p>
+          </div>
+          <div class="oppet">
+            <h3>Kontakt:</h3>
+            <p>hej@kafehornet.example · 08-123 456 78</p>
+          </div>
+        </div>
+      </section>
     </footer>
+    <script src="script.js"></script>
   </body>
 </html>
