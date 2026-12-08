@@ -58,6 +58,7 @@ img {
   width: 100%;
   max-width: 350px;
   height: auto;
+  margin-top: 30px;
 }
 
 .latte {
@@ -74,6 +75,7 @@ img {
   padding: 10px 12px;
   background-color: #b5502b;
   text-decoration: none;
+  margin-bottom: 30px;
 }
 
 .kort {
@@ -130,6 +132,7 @@ header {
   display: flex;
   justify-content: space-around;
   flex: 1;
+  flex-direction: column;
 }
 
 .tvastolar {
@@ -140,9 +143,10 @@ header {
 }
 
 .farmorhuvud {
-  flex-direction: row;
+  flex-direction: column;
   display: flex;
   justify-content: space-around;
+  gap: 20px;
 }
 
 .vegansk {
@@ -176,6 +180,7 @@ ul {
 .pris {
   color: #b5502b;
   margin-left: auto;
+  white-space: nowrap;
 }
 
 .kategori {
@@ -190,11 +195,13 @@ footer .footer-parent {
   padding: 35px;
   background-color: #f1e8dc;
   margin-top: auto;
+  flex-direction: column;
 }
 
 .footer-hornet {
   color: #b5502b;
   font-size: small;
+  margin-top: auto;
 }
 
 .inneholl {
@@ -204,6 +211,7 @@ footer .footer-parent {
   gap: 24px;
   margin: 0 auto;
   margin-top: auto;
+  flex-direction: column;
 }
 
 .open-right-now {
@@ -239,9 +247,6 @@ footer .footer-parent {
   color: #ffffff;
 }
 
-@media (max-width: 699px) {
-}
-
 .felmeddelande {
   color: #c0392b;
   font-family:
@@ -251,4 +256,30 @@ footer .footer-parent {
 
 .hidden {
   display: none;
+}
+.bekraftelse {
+  background-color: #e7efe4;
+  color: #2b2118;
+  font-family: Georgia, serif;
+  padding: 20px;
+  border-radius: 30px;
+  border-color: 1px, solid, #096c22;
+}
+
+@media (min-width: 700px) {
+  .trekortstart ul {
+    flex-direction: row;
+  }
+
+  .farmorhuvud {
+    flex-direction: row;
+  }
+
+  .footer-parent footer {
+    flex-direction: row;
+  }
+
+  .inneholl {
+    flex-direction: row;
+  }
 }

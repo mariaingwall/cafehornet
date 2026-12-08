@@ -19,6 +19,10 @@ const dateInput = document.querySelector("#dates");
 const timeInput = document.querySelector("#times");
 const partnerInput = document.querySelector("#peepz");
 
+//Bekrfäftelsen
+
+const confirmation = document.querySelector("#bekraftelse");
+
 form.addEventListener("submit", function (event) {
   event.preventDefault();
 
@@ -56,5 +60,25 @@ form.addEventListener("submit", function (event) {
     allOK = false;
   } else {
     memberError.classList.add("hidden");
+  }
+
+  if (allOK === true) {
+    form.classlist;
+  }
+
+  if (allOK) {
+    confirmation.textContent =
+      "Tack " +
+      nameInput.value.trim() +
+      "! Du har nu bokat bord för " +
+      partnerInput.value.trim() +
+      " personer den " +
+      dateInput.value.trim() +
+      "." +
+      "Vi skickar en bekräftelse till " +
+      emailInput.value.trim() +
+      ".";
+
+    confirmation.classList.remove("hidden");
   }
 });
