@@ -54,7 +54,7 @@ img {
 }
 
 .tvastolarbilden {
-  border-radius: 30;
+  border-radius: 30px;
   width: 100%;
   max-width: 350px;
   height: auto;
@@ -94,7 +94,7 @@ img {
   text-decoration: none;
   font-family: Georgia, serif;
   color: #2b2118;
-  text-size-adjust: 1rem;
+  font-size: 1rem;
 }
 
 .menyn a {
@@ -249,9 +249,8 @@ footer .footer-parent {
 
 .felmeddelande {
   color: #c0392b;
-  font-family:
-    system-ui / Helvetica / Arial,
-    18px;
+  font-family: system-ui, Helvetica, Arial;
+  font-size: 18px;
 }
 
 .hidden {
@@ -263,7 +262,7 @@ footer .footer-parent {
   font-family: Georgia, serif;
   padding: 20px;
   border-radius: 30px;
-  border-color: 1px, solid, #096c22;
+  border: 1px solid #096c22;
 }
 
 @media (min-width: 700px) {

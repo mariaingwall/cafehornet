@@ -75,7 +75,7 @@ form.addEventListener("submit", function (event) {
       " personer den " +
       dateInput.value.trim() +
       "." +
-      "Vi skickar en bekräftelse till " +
+      " Vi skickar en bekräftelse till " +
       emailInput.value.trim() +
       ".";
 
