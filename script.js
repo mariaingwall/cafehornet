@@ -63,7 +63,7 @@ form.addEventListener("submit", function (event) {
   }
 
   if (allOk === true) {
-    form.classlist;
+    form.classList.add("hidden");
   }
 
   if (allOk) {
@@ -74,6 +74,8 @@ form.addEventListener("submit", function (event) {
       partnerInput.value.trim() +
       " personer den " +
       dateInput.value.trim() +
+      ", " +
+      timeInput.value.trim() +
       "." +
       " Vi skickar en bekräftelse till " +
       emailInput.value.trim() +
