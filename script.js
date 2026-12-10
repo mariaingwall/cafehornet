@@ -26,11 +26,11 @@ const confirmation = document.querySelector("#bekraftelse");
 form.addEventListener("submit", function (event) {
   event.preventDefault();
 
-  let allOK = true;
+  let allOk = true;
 
   if (nameInput.value.trim() === "") {
     nameError.classList.remove("hidden");
-    allOK = false;
+    allOk = false;
   } else {
     nameError.classList.add("hidden");
   }
@@ -39,34 +39,34 @@ form.addEventListener("submit", function (event) {
     emailError.classList.add("hidden");
   } else {
     emailError.classList.remove("hidden");
-    allOK = false;
+    allOk = false;
   }
   if (dateInput.value.trim() === "") {
     dateError.classList.remove("hidden");
-    allOK = false;
+    allOk = false;
   } else {
     dateError.classList.add("hidden");
   }
 
   if (timeInput.value.trim() === "") {
     timeError.classList.remove("hidden");
-    allOK = false;
+    allOk = false;
   } else {
     timeError.classList.add("hidden");
   }
 
   if (partnerInput.value.trim() === "") {
     memberError.classList.remove("hidden");
-    allOK = false;
+    allOk = false;
   } else {
     memberError.classList.add("hidden");
   }
 
-  if (allOK === true) {
+  if (allOk === true) {
     form.classlist;
   }
 
-  if (allOK) {
+  if (allOk) {
     confirmation.textContent =
       "Tack " +
       nameInput.value.trim() +
